@@ -58,3 +58,92 @@
   </main>
   <app-footer></app-footer>
 </div>
+
+<div class="modal fade" id="tambahModal" tabindex="-1" aria-labelledby="tambahModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title" id="tambahModalLabel">
+          <i class="bi bi-plus-lg me-1"></i>
+          Mahasiswa Baru
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="row">
+          <div class="col-md-12">
+            <label>NIM</label>
+            <input type="text" id="nimText" class="form-control" />
+          </div>
+        </div>
+        <div class="row mt-2">
+          <div class="col-md-12">
+            <label>Nama</label>
+            <input type="text" id="namaText" class="form-control" />
+          </div>
+        </div>
+        <div class="row mt-2">
+          <div class="col-md-12">
+            <label>Jenis Kelamin</label>
+            <select id="jenisKelaminSelect" class="form-control">
+              <option value="Laki-laki">Laki-laki</option>
+              <option value="Perempuan">Perempuan</option>
+            </select>
+          </div>
+        </div>
+        <div class="row mt-2">
+          <div class="col-md-12">
+            <label>Tempat Lahir</label>
+            <input type="text" id="tempatLahirText" class="form-control" />
+          </div>
+        </div>
+        <div class="row mt-2">
+          <div class="col-md-12">
+            <label>Tanggal Lahir (yyyy-mm-dd)</label>
+            <input type="date" id="tanggalLahirText" class="form-control" />
+          </div>
+        </div>
+        <div class="row mt-2">
+          <div class="col-md-12">
+            <label>Jurusan / Prodi</label>
+            <select id="jpSelect" class="form-control">
+              <option value="SI/SI">SI/SI</option>
+              <option value="TI/TI">TI/TI</option>
+            </select>
+          </div>
+        </div>
+        <div class="row mt-2">
+          <div class="col-md-12">
+            <label>Alamat</label>
+            <input type="text" id="alamatText" class="form-control" />
+          </div>
+        </div>
+        <div class="row mt-2">
+          <div class="col-md-12">
+            <label>Status Pernikahan</label>
+            <select id="statusNikahSelect" class="form-control">
+              <option value="Belum Menikah">Belum Menikah</option>
+              <option value="Menikah">Menikah</option>
+              <option value="Duda">Duda</option>
+              <option value="Janda">Janda</option>
+            </select>
+          </div>
+        </div>
+        <div class="row mt-2">
+          <div class="col-md-12">
+            <label>Tahun Masuk</label>
+            <input type="number" id="tahunMasukText" class="form-control" />
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          <i class="bi bi-x-lg me-1"></i> Batal
+        </button>
+        <button type="button" class="btn btn-primary" (click)="postRecord()">
+          <i class="bi bi-floppy me-1"></i> Simpan
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

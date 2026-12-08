@@ -24,7 +24,7 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/styles.css", "public/css/adminlte.css"],
+            "styles": ["src/styles.css", "public/css/adminlte.css", "node_modules/tabulator-tables/dist/css/tabulator_bootstrap5.min.css"],
             "scripts": ["public/js/adminlte.js"]
           },
           "configurations": {
