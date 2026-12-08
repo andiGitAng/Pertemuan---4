@@ -39,6 +39,28 @@
           </div>
         </div>
 
+        <div class="row mb-2">
+          <div class="col-md-4">
+            <div class="d-flex align-items-center">
+              <input
+                id="searchMahasiswa"
+                type="search"
+                class="form-control"
+                placeholder="Cari NIM atau Nama..."
+                (input)="onSearch($event)"
+              />
+              <button
+                style="width: 38px; height: 38px; text-decoration: none;"
+                title="Refresh"
+                aria-label="Refresh"
+                (click)="refreshMahasiswa()"
+              >
+                <i class="bi bi-arrow-clockwise fs-5"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
         <div class="row">
           <div class="col-12">
             <div class="card card-primary card-outline mahasiswa-datatable-card">

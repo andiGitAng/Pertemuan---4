@@ -159,6 +159,23 @@ export class Mahasiswa implements AfterViewInit {
       return;
     }
 
-    this.table1.setFilter('Nama', 'like', keyword);
+    const keywordLower = keyword.toLowerCase();
+    this.table1.setFilter((data: any) =>
+      String(data.NIM || '').toLowerCase().includes(keywordLower) ||
+      String(data.Nama || '').toLowerCase().includes(keywordLower),
+    );
+  }
+
+  refreshMahasiswa(): void {
+    const searchInput = document.getElementById('searchMahasiswa') as HTMLInputElement | null;
+    if (searchInput) {
+      searchInput.value = '';
+    }
+
+    if (this.table1) {
+      this.table1.clearFilter();
+    }
+
+    this.bindMahasiswa();
   }
 }
